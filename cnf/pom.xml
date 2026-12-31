@@ -102,7 +102,7 @@
 		<dependency>
 			<groupId>commons-fileupload</groupId>
 			<artifactId>commons-fileupload</artifactId>
-			<version>1.5</version>
+			<version>1.6.0</version>
 		</dependency>
 		<dependency>
 			<!-- Apache Commons IO is a library of utilities to assist with developing IO functionality. -->
